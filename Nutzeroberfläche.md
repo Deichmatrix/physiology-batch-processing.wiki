@@ -2,7 +2,7 @@
 
 Um das Macro zu starten, wird in der Menüleiste von Fiji `Plugins -> Macros -> Edit...` angeklickt und die zuvor heruntergeladene Macro-Datei ausgewählt. Im neu geöffneten Fenster sollte im Menü bei `Language` die Option `ImageJ Macro` ausgewählt sein. Dann kann man unten links auf den `Run` Button klicken und das folgende Fenster sollte erscheinen:
 
-![GUI des Macros](docs/MacroGUI.PNG)
+![GUI des Macros](https://github.com/Deichmatrix/physiology-batch-processing/blob/f626ba821071d794f8657d19d1284a9407543378/docs/MacroGUI.PNG)
 
 ### Nutzeroberfläche
 
